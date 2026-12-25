@@ -1,378 +1,353 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Golden Ceylon Hub | Premium Fashion Sri Lanka</title>
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>
+Golden Ceylon Hub | Premium Fashion
+</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+rel="stylesheet">
 
 <style>
 
-:root {
-    --gold: #d4af37;
-    --light-gold: #f6df8a;
-    --dark: #0a0a0a;
-    --card-bg: #161616;
-    --text-gray: #b0b0b0;
-    --whatsapp: #25D366;
+:root{
+    --gold:#d4af37;
+    --dark:#0a0a0a;
+    --card:#171717;
+    --gray:#aaaaaa;
 }
 
-* {
-    box-sizing: border-box;
+*{
+    box-sizing:border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 110px;
+html{
+    scroll-behavior:smooth;
 }
 
-body {
-    margin: 0;
-    padding: 0;
-    background: var(--dark);
-    color: white;
-    font-family: 'Montserrat', Arial, sans-serif;
-    line-height: 1.6;
+body{
+    margin:0;
+    background:var(--dark);
+    color:white;
+    font-family:Montserrat,Arial,sans-serif;
 }
 
-/* Navigation */
-
-nav {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: rgba(0, 0, 0, 0.95);
-    backdrop-filter: blur(10px);
-    padding: 18px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    border-bottom: 1px solid #262626;
+nav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:#000;
+    padding:18px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+    border-bottom:1px solid #333;
 }
 
-.logo {
-    color: var(--gold);
-    font-family: 'Playfair Display', Georgia, serif;
-    font-weight: 800;
-    font-size: 24px;
-    letter-spacing: 2px;
+.logo{
+    color:var(--gold);
+    font-family:"Playfair Display",serif;
+    font-size:25px;
+    font-weight:bold;
+    cursor:pointer;
 }
 
-.nav-links {
-    display: flex;
-    gap: 25px;
+.nav-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
 }
 
-.nav-links a {
-    color: white;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    transition: 0.3s;
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:bold;
 }
 
-.nav-links a:hover {
-    color: var(--gold);
+.nav-links a:hover{
+    color:var(--gold);
 }
 
-/* Main background */
+.hero{
+    min-height:85vh;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    padding:7%;
 
-.hero {
-    min-height: 85vh;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    padding: 8%;
-
-    background-image:
-        linear-gradient(
-            to right,
-            rgba(0,0,0,0.15),
-            rgba(0,0,0,0.95)
-        ),
-        url("https://images.pexels.com/photos/13578629/pexels-photo-13578629.jpeg?auto=compress&cs=tinysrgb&w=1400");
-
-    background-position: left center;
-    background-size: cover;
-    background-repeat: no-repeat;
+    background:
+    linear-gradient(to right,
+    rgba(0,0,0,0.1),
+    rgba(0,0,0,0.95)),
+    url("https://images.pexels.com/photos/13578629/pexels-photo-13578629.jpeg?auto=compress&cs=tinysrgb&w=1400")
+    center/cover no-repeat;
 }
 
-.hero-content {
-    max-width: 600px;
-    text-align: right;
+.hero-content{
+    text-align:right;
+    max-width:600px;
 }
 
-.badge {
-    display: inline-block;
-    background: var(--gold);
-    color: black;
-    padding: 12px 24px;
-    border-radius: 50px;
-    font-weight: 800;
-    font-size: 13px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    margin-bottom: 20px;
+.badge{
+    display:inline-block;
+    background:var(--gold);
+    color:black;
+    padding:10px 25px;
+    border-radius:30px;
+    font-weight:bold;
 }
 
-h1 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(48px, 8vw, 90px);
-    line-height: 1.05;
-    margin: 0 0 20px;
+h1{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(50px,8vw,95px);
+    line-height:1;
 }
 
-.gold {
-    color: var(--gold);
+.gold{
+    color:var(--gold);
 }
 
-.hero p {
-    color: #dddddd;
-    font-size: 16px;
-    margin: 0 0 30px;
+.shop-btn{
+    display:inline-block;
+    background:var(--gold);
+    color:black;
+    padding:15px 35px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:20px;
 }
 
-.shop-btn {
-    display: inline-block;
-    background: var(--gold);
-    color: black;
-    padding: 16px 42px;
-    text-decoration: none;
-    font-weight: 800;
-    letter-spacing: 2px;
-    border-radius: 4px;
-    transition: 0.3s;
+.section{
+    padding:70px 5%;
 }
 
-.shop-btn:hover {
-    background: white;
-    transform: translateY(-3px);
+.section-title{
+    color:var(--gold);
+    font-family:"Playfair Display",serif;
+    font-size:40px;
+    text-align:center;
 }
 
-/* Collection */
-
-.collection {
-    padding: 90px 6%;
-    text-align: center;
-}
-
-.section-title {
-    color: var(--gold);
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(30px, 5vw, 40px);
-    margin: 0 0 10px;
-}
-
-.section-subtitle {
-    color: var(--text-gray);
-    margin: 0 0 50px;
-    font-size: 15px;
-}
-
-.products {
-    display: grid;
+.categories{
+    display:grid;
     grid-template-columns:
-        repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-    gap: 30px;
+    repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
 }
 
-.product {
-    background: var(--card-bg);
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid #262626;
-    transition: 0.3s ease;
-    display: flex;
-    flex-direction: column;
+.category{
+    min-height:250px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    padding:25px;
+    border-radius:12px;
+    background-size:cover;
+    background-position:center;
+    text-decoration:none;
+    color:white;
+    border:1px solid #333;
+    transition:0.3s;
 }
 
-.product:hover {
-    transform: translateY(-8px);
-    border-color: var(--gold);
-    box-shadow: 0 10px 30px rgba(212,175,55,0.15);
+.category:hover{
+    transform:translateY(-8px);
+    border-color:var(--gold);
 }
 
-.img-box {
-    width: 100%;
-    height: 340px;
-    overflow: hidden;
-    position: relative;
+.category h3{
+    color:var(--gold);
+    font-size:26px;
+    margin:0;
 }
 
-.img-box img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: 0.5s ease;
+.category p{
+    font-size:14px;
 }
 
-.product:hover .img-box img {
-    transform: scale(1.08);
+.search{
+    display:block;
+    width:100%;
+    max-width:600px;
+    margin:25px auto;
+    padding:16px;
+    background:#222;
+    color:white;
+    border:1px solid #444;
+    border-radius:8px;
+    font-size:16px;
 }
 
-.tag {
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    background: rgba(0,0,0,0.8);
-    color: var(--gold);
-    padding: 5px 12px;
-    font-size: 11px;
-    font-weight: 700;
-    border-radius: 4px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    z-index: 1;
+.filters{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:35px;
 }
 
-.product-info {
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-    justify-content: space-between;
+.filter-btn{
+    background:#222;
+    color:white;
+    border:1px solid #444;
+    padding:10px 18px;
+    border-radius:25px;
+    cursor:pointer;
 }
 
-.product h3 {
-    color: white;
-    font-size: 18px;
-    margin: 0 0 6px;
+.filter-btn:hover{
+    background:var(--gold);
+    color:black;
 }
 
-.desc {
-    color: var(--text-gray);
-    font-size: 13px;
-    margin: 0 0 15px;
+.products{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(min(100%,240px),1fr));
+    gap:25px;
 }
 
-.price {
-    color: var(--gold);
-    font-size: 20px;
-    font-weight: 800;
-    margin: 0 0 18px;
+.product{
+    background:var(--card);
+    border:1px solid #292929;
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.3s;
 }
 
-.order-btn {
-    display: block;
-    background: var(--whatsapp);
-    color: white;
-    padding: 12px 20px;
-    text-decoration: none;
-    border-radius: 6px;
-    font-weight: 700;
-    font-size: 14px;
-    letter-spacing: 1px;
-    transition: 0.3s;
+.product:hover{
+    transform:translateY(-7px);
+    border-color:var(--gold);
 }
 
-.order-btn:hover {
-    background: #128C7E;
+.product img{
+    width:100%;
+    height:330px;
+    object-fit:cover;
+    display:block;
 }
 
-/* Footer */
-
-footer {
-    background: black;
-    text-align: center;
-    padding: 60px 20px;
-    border-top: 1px solid #222;
+.product-info{
+    padding:20px;
 }
 
-footer h2 {
-    color: var(--gold);
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 28px;
-    margin: 0 0 15px;
+.product h3{
+    margin-top:0;
 }
 
-footer p {
-    color: var(--text-gray);
-    font-size: 14px;
-    margin: 0 0 8px;
+.description{
+    color:var(--gray);
+    font-size:13px;
+    min-height:60px;
 }
 
-.copyright {
-    margin-top: 20px;
-    font-size: 12px;
+.price{
+    color:var(--gold);
+    font-size:23px;
+    font-weight:bold;
 }
 
-/* Floating WhatsApp */
-
-.whatsapp {
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-    background: var(--whatsapp);
-    color: white;
-    padding: 14px 24px;
-    border-radius: 50px;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 15px;
-    box-shadow: 0 5px 20px rgba(37,211,102,0.4);
-    z-index: 999;
-    transition: 0.3s;
+.order-btn{
+    display:block;
+    background:#25D366;
+    color:white;
+    padding:12px;
+    text-align:center;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+    font-size:13px;
 }
 
-.whatsapp:hover {
-    transform: scale(1.05);
+.order-btn:hover{
+    background:#128C7E;
 }
 
-/* Mobile */
+.back-btn{
+    display:inline-block;
+    color:var(--gold);
+    text-decoration:none;
+    margin-bottom:20px;
+}
 
-@media (max-width: 768px) {
+footer{
+    background:black;
+    text-align:center;
+    padding:60px 20px;
+    border-top:1px solid #333;
+}
 
-    nav {
-        flex-direction: column;
-        gap: 12px;
+footer h2{
+    color:var(--gold);
+    font-family:"Playfair Display",serif;
+}
+
+footer a{
+    color:var(--gold);
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:14px 20px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    z-index:99;
+}
+
+.empty{
+    color:var(--gray);
+    text-align:center;
+    grid-column:1/-1;
+}
+
+@media(max-width:768px){
+
+    nav{
+        justify-content:center;
     }
 
-    .logo {
-        font-size: 20px;
-        text-align: center;
+    .logo{
+        text-align:center;
     }
 
-    .nav-links {
-        gap: 20px;
+    .nav-links{
+        justify-content:center;
+        gap:12px;
     }
 
-    .nav-links a {
-        font-size: 12px;
+    .hero{
+        justify-content:center;
     }
 
-    .hero {
-        justify-content: center;
-        text-align: center;
-        min-height: 75vh;
-        background-position: 35% center;
+    .hero-content{
+        text-align:center;
+        background:rgba(0,0,0,0.7);
+        padding:25px;
+        border-radius:12px;
     }
 
-    .hero-content {
-        text-align: center;
-        background: rgba(0,0,0,0.70);
-        padding: 25px;
-        border-radius: 12px;
-    }
-
-    .collection {
-        padding: 60px 5%;
-    }
-
-    .whatsapp {
-        bottom: 15px;
-        right: 15px;
-        padding: 12px 18px;
-        font-size: 13px;
+    .section-title{
+        font-size:32px;
     }
 }
 
@@ -383,376 +358,505 @@ footer p {
 
 <nav>
 
-    <div class="logo">
-        ♛ GOLDEN CEYLON HUB
-    </div>
+<div class="logo" onclick="location.hash='#home'">
+♛ GOLDEN CEYLON HUB
+</div>
 
-    <div class="nav-links">
-        <a href="#">Home</a>
-        <a href="#collection">Collections</a>
-        <a href="#contact">Contact</a>
-    </div>
+<div class="nav-links">
+
+<a href="#home">HOME</a>
+
+<a href="#men">MEN</a>
+
+<a href="#women">WOMEN</a>
+
+<a href="#denim">DENIM</a>
+
+<a href="#cotton">COTTON</a>
+
+<a href="#shirts">SHIRTS</a>
+
+<a href="#all">SHOP</a>
+
+<a href="#contact">CONTACT</a>
+
+</div>
 
 </nav>
 
+<main id="homePage">
+
 <section class="hero">
 
-    <div class="hero-content">
+<div class="hero-content">
 
-        <div class="badge">
-            New Season 2026
-        </div>
+<span class="badge">
+NEW SEASON 2026
+</span>
 
-        <h1>
-            CEYLON<br>
-            <span class="gold">LUXURY</span>
-        </h1>
+<h1>
+CEYLON<br>
+<span class="gold">LUXURY</span>
+</h1>
 
-        <p>
-            Sri Lanka's finest clothing collections.
-            Crafted for elegance, comfort, and timeless
-            street style.
-        </p>
+<p>
+Premium fashion for everyone in Sri Lanka.
+</p>
 
-        <a href="#collection" class="shop-btn">
-            EXPLORE COLLECTION
-        </a>
+<a class="shop-btn" href="#all">
+EXPLORE COLLECTION
+</a>
 
-    </div>
+</div>
 
 </section>
 
-<section class="collection" id="collection">
+<section class="section">
 
-    <h2 class="section-title">
-        TOP 10 COLLECTIONS
-    </h2>
+<h2 class="section-title">
+SHOP BY CATEGORY
+</h2>
 
-    <p class="section-subtitle">
-        Trending Sri Lankan fashion &amp;
-        premium everyday essentials
-    </p>
-
-    <div class="products">
-
-        <!-- Product 1 -->
-
-        <div class="product">
-            <div class="img-box">
-                <span class="tag">Best Seller</span>
-                <img
-                    src="https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?auto=compress&cs=tinysrgb&w=600"
-                    alt="Ceylon Linen Shirt"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <div>
-                    <h3>Ceylon Linen Shirt</h3>
-                    <p class="desc">
-                        Breathable pure linen, perfect for Sri Lankan tropical weather.
-                    </p>
-                </div>
-
-                <div>
-                    <p class="price">Rs. 4,200</p>
-                    <a class="order-btn"
-                       href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Ceylon%20Linen%20Shirt">
-                        ORDER ON WHATSAPP
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Product 2 -->
-
-        <div class="product">
-            <div class="img-box">
-                <span class="tag">Trending</span>
-                <img
-                    src="https://images.pexels.com/photos/1656684/pexels-photo-1656684.jpeg?auto=compress&cs=tinysrgb&w=600"
-                    alt="Oversized Street Tee"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <div>
-                    <h3>Oversized Street Tee</h3>
-                    <p class="desc">
-                        Heavyweight 240 GSM cotton with drop-shoulder urban fit.
-                    </p>
-                </div>
-
-                <div>
-                    <p class="price">Rs. 2,800</p>
-                    <a class="order-btn"
-                       href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Oversized%20Street%20Tee">
-                        ORDER ON WHATSAPP
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Product 3 -->
-
-        <div class="product">
-            <div class="img-box">
-                <span class="tag">New Arrival</span>
-                <img
-                    src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=600"
-                    alt="Modern Batik Dress"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <div>
-                    <h3>Modern Batik Dress</h3>
-                    <p class="desc">
-                        Handcrafted vibrant Ceylon batik styling for casual &amp; evening wear.
-                    </p>
-                </div>
-
-                <div>
-                    <p class="price">Rs. 6,500</p>
-                    <a class="order-btn"
-                       href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Modern%20Batik%20Dress">
-                        ORDER ON WHATSAPP
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Product 4 -->
-
-        <div class="product">
-            <div class="img-box">
-                <span class="tag">Classic</span>
-                <img
-                    src="https://images.pexels.com/photos/8346230/pexels-photo-8346230.jpeg?auto=compress&cs=tinysrgb&w=600"
-                    alt="Signature Black Tee"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <div>
-                    <h3>Signature Black Tee</h3>
-                    <p class="desc">
-                        Ultra-soft slim fit cotton tee. A must-have wardrobe essential.
-                    </p>
-                </div>
-
-                <div>
-                    <p class="price">Rs. 2,500</p>
-                    <a class="order-btn"
-                       href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Signature%20Black%20Tee">
-                        ORDER ON WHATSAPP
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Product 5 -->
-
-        <div class="product">
-            <div class="img-box">
-                <span class="tag">Limited</span>
-                <img
-                    src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=600"
-                    alt="Colombo Urban Hoodie"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <div>
-                    <h3>Colombo Urban Hoodie</h3>
-                    <p class="desc">
-                        Premium fleece hoodie ideal for Nuwara Eliya trips &amp; night outs.
-                    </p>
-                </div>
-
-                <div>
-                    <p class="price">Rs. 5,200</p>
-                    <a class="order-btn"
-                       href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Colombo%20Urban%20Hoodie">
-                        ORDER ON WHATSAPP
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Product 6 -->
-
-        <div class="product">
-            <div class="img-box">
-                <span class="tag">Office Wear</span>
-                <img
-                    src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=600"
-                    alt="Smart Casual Polo"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <div>
-                    <h3>Smart Casual Polo</h3>
-                    <p class="desc">
-                        Crisp collar polo shirt for workdays and weekend dinners.
-                    </p>
-                </div>
-
-                <div>
-                    <p class="price">Rs. 3,400</p>
-                    <a class="order-btn"
-                       href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Smart%20Casual%20Polo">
-                        ORDER ON WHATSAPP
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Product 7 -->
-
-        <div class="product">
-            <div class="img-box">
-                <span class="tag">Summer Vibe</span>
-                <img
-                    src="https://images.pexels.com/photos/1926769/pexels-photo-1926769.jpeg?auto=compress&cs=tinysrgb&w=600"
-                    alt="Tropical Midi Dress"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <div>
-                    <h3>Tropical Midi Dress</h3>
-                    <p class="desc">
-                        Lightweight flowy silhouette inspired by southern coastal fashion.
-                    </p>
-                </div>
-
-                <div>
-                    <p class="price">Rs. 4,800</p>
-                    <a class="order-btn"
-                       href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Tropical%20Midi%20Dress">
-                        ORDER ON WHATSAPP
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Product 8 -->
-
-        <div class="product">
-            <div class="img-box">
-                <span class="tag">Popular</span>
-                <img
-                    src="https://images.pexels.com/photos/4066292/pexels-photo-4066292.jpeg?auto=compress&cs=tinysrgb&w=600"
-                    alt="Classic Denim Layer"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <div>
-                    <h3>Classic Denim Layer</h3>
-                    <p class="desc">
-                        Durable washed denim jacket with modern tailored stitching.
-                    </p>
-                </div>
-
-                <div>
-                    <p class="price">Rs. 6,900</p>
-                    <a class="order-btn"
-                       href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Classic%20Denim%20Layer">
-                        ORDER ON WHATSAPP
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Product 9 -->
-
-        <div class="product">
-            <div class="img-box">
-                <span class="tag">Activewear</span>
-                <img
-                    src="https://images.pexels.com/photos/16069737/pexels-photo-16069737.jpeg?auto=compress&cs=tinysrgb&w=600"
-                    alt="Urban Cargo and Tee Set"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <div>
-                    <h3>Urban Cargo &amp; Tee Set</h3>
-                    <p class="desc">
-                        Relaxed street-ready outfit crafted for everyday movement.
-                    </p>
-                </div>
-
-                <div>
-                    <p class="price">Rs. 5,500</p>
-                    <a class="order-btn"
-                       href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Urban%20Cargo%20Set">
-                        ORDER ON WHATSAPP
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Product 10 -->
-
-        <div class="product">
-            <div class="img-box">
-                <span class="tag">Luxury</span>
-                <img
-                    src="https://images.pexels.com/photos/2896853/pexels-photo-2896853.jpeg?auto=compress&cs=tinysrgb&w=600"
-                    alt="Royal Evening Blazer"
-                    loading="lazy">
-            </div>
-
-            <div class="product-info">
-                <div>
-                    <h3>Royal Evening Blazer</h3>
-                    <p class="desc">
-                        Sharp tailored blazer designed for weddings &amp; special occasions.
-                    </p>
-                </div>
-
-                <div>
-                    <p class="price">Rs. 9,500</p>
-                    <a class="order-btn"
-                       href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Royal%20Evening%20Blazer">
-                        ORDER ON WHATSAPP
-                    </a>
-                </div>
-            </div>
-        </div>
-
-    </div>
+<div class="categories" id="categories">
+</div>
 
 </section>
+
+<section class="section">
+
+<h2 class="section-title">
+TOP 10 COLLECTIONS
+</h2>
+
+<div class="products" id="homeProducts">
+</div>
+
+</section>
+
+</main>
+
+<main id="shopPage" hidden>
+
+<section class="section">
+
+<a href="#home" class="back-btn">
+← BACK TO HOME
+</a>
+
+<h2 class="section-title" id="pageTitle">
+ALL PRODUCTS
+</h2>
+
+<input
+class="search"
+id="searchInput"
+type="search"
+placeholder="Search shirts, jeans, hoodies...">
+
+<div class="filters" id="filters">
+</div>
+
+<div class="products" id="shopProducts">
+</div>
+
+</section>
+
+</main>
 
 <footer id="contact">
 
-    <h2>♛ GOLDEN CEYLON HUB</h2>
+<h2>
+♛ GOLDEN CEYLON HUB
+</h2>
 
-    <p>
-        Premium Fashion &amp; Islandwide Delivery Across Sri Lanka
-    </p>
+<p>Premium Fashion in Sri Lanka</p>
 
-    <p>
-        WhatsApp Orders:
-        <strong>070 139 1064</strong>
-    </p>
+<p>Islandwide Delivery Across Sri Lanka</p>
 
-    <p class="copyright">
-        © 2026 Golden Ceylon Hub.
-        All Rights Reserved.
-    </p>
+<p>
+WhatsApp:
+<a href="https://wa.me/94701391064">
+070 139 1064
+</a>
+</p>
+
+<p>
+© 2026 Golden Ceylon Hub.
+All Rights Reserved.
+</p>
 
 </footer>
 
 <a class="whatsapp"
-   href="https://wa.me/94701391064"
-   aria-label="Chat on WhatsApp">
-    Chat on WhatsApp
+href="https://wa.me/94701391064">
+WhatsApp
 </a>
+
+<script>
+
+const phone = "94701391064";
+
+const products = [
+
+{
+name:"Ceylon Linen Shirt",
+price:4200,
+tag:"Best Seller",
+description:"Breathable pure linen, perfect for Sri Lankan tropical weather.",
+image:"298863",
+categories:["men","shirts"]
+},
+
+{
+name:"Oversized Street Tee",
+price:2800,
+tag:"Trending",
+description:"Heavyweight 240 GSM cotton with drop-shoulder urban fit.",
+image:"1656684",
+categories:["men","cotton","shirts"]
+},
+
+{
+name:"Modern Batik Dress",
+price:6500,
+tag:"New Arrival",
+description:"Handcrafted vibrant Ceylon batik styling for casual and evening wear.",
+image:"1536619",
+categories:["women"]
+},
+
+{
+name:"Signature Black Tee",
+price:2500,
+tag:"Classic",
+description:"Ultra-soft slim fit cotton tee.",
+image:"8346230",
+categories:["men","cotton","shirts"]
+},
+
+{
+name:"Colombo Urban Hoodie",
+price:5200,
+tag:"Limited",
+description:"Premium fleece hoodie ideal for trips and night outs.",
+image:"1183266",
+categories:["men","jackets"]
+},
+
+{
+name:"Smart Casual Polo",
+price:3400,
+tag:"Office Wear",
+description:"Crisp collar polo shirt for workdays and weekend dinners.",
+image:"1043474",
+categories:["men","shirts"]
+},
+
+{
+name:"Tropical Midi Dress",
+price:4800,
+tag:"Summer Vibe",
+description:"Lightweight flowy silhouette inspired by coastal fashion.",
+image:"1926769",
+categories:["women"]
+},
+
+{
+name:"Classic Denim Layer",
+price:6900,
+tag:"Popular",
+description:"Durable washed denim jacket with modern tailored stitching.",
+image:"4066292",
+categories:["men","denim","jackets"]
+},
+
+{
+name:"Urban Cargo & Tee Set",
+orderName:"Urban Cargo Set",
+price:5500,
+tag:"Activewear",
+description:"Relaxed street-ready outfit for everyday movement.",
+image:"16069737",
+categories:["men"]
+},
+
+{
+name:"Royal Evening Blazer",
+price:9500,
+tag:"Luxury",
+description:"Sharp tailored blazer for weddings and special occasions.",
+image:"2896853",
+categories:["men","jackets"]
+}
+
+];
+
+const categories = [
+
+{
+id:"men",
+name:"Men's Fashion",
+image:"16069737"
+},
+
+{
+id:"women",
+name:"Women's Fashion",
+image:"1536619"
+},
+
+{
+id:"denim",
+name:"Denim Collection",
+image:"4066292"
+},
+
+{
+id:"cotton",
+name:"Cotton Collection",
+image:"8346230"
+},
+
+{
+id:"shirts",
+name:"Shirts & T-Shirts",
+image:"1656684"
+},
+
+{
+id:"jackets",
+name:"Hoodies & Jackets",
+image:"1183266"
+},
+
+{
+id:"all",
+name:"All Products",
+image:"13578629"
+}
+
+];
+
+function photo(id){
+    return "https://images.pexels.com/photos/"
+    + id
+    + "/pexels-photo-"
+    + id
+    + ".jpeg?auto=compress&cs=tinysrgb&w=600";
+}
+
+function showCategories(){
+
+    const box = document.getElementById("categories");
+
+    box.innerHTML = categories.map(category => `
+
+        <a class="category"
+        href="#${category.id}"
+
+        style="background-image:
+        linear-gradient(transparent,#000),
+        url('${photo(category.image)}')">
+
+        <h3>${category.name}</h3>
+
+        <p>EXPLORE COLLECTION →</p>
+
+        </a>
+
+    `).join("");
+
+}
+
+function showProducts(list,elementId){
+
+    const box = document.getElementById(elementId);
+
+    if(list.length === 0){
+
+        box.innerHTML = `
+        <p class="empty">
+        No products found.
+        </p>`;
+
+        return;
+    }
+
+    box.innerHTML = list.map(product => {
+
+        const message =
+        "Hello Golden Ceylon Hub! I want to order "
+        + (product.orderName || product.name);
+
+        const orderLink =
+        "https://wa.me/"
+        + phone
+        + "?text="
+        + encodeURIComponent(message);
+
+        return `
+
+        <div class="product">
+
+            <img
+            src="${photo(product.image)}"
+            alt="${product.name}"
+            loading="lazy">
+
+            <div class="product-info">
+
+                <small class="gold">
+                ${product.tag}
+                </small>
+
+                <h3>${product.name}</h3>
+
+                <p class="description">
+                ${product.description}
+                </p>
+
+                <p class="price">
+                Rs. ${product.price.toLocaleString("en-US")}
+                </p>
+
+                <a class="order-btn"
+                href="${orderLink}">
+
+                ORDER ON WHATSAPP
+
+                </a>
+
+            </div>
+
+        </div>
+
+        `;
+
+    }).join("");
+
+}
+
+function showFilters(){
+
+    const box = document.getElementById("filters");
+
+    box.innerHTML = categories.map(category => `
+
+        <button class="filter-btn"
+        onclick="location.hash='#${category.id}'">
+
+        ${category.name}
+
+        </button>
+
+    `).join("");
+
+}
+
+function openPage(){
+
+    const page =
+    location.hash.replace("#","") || "home";
+
+    const home =
+    document.getElementById("homePage");
+
+    const shop =
+    document.getElementById("shopPage");
+
+    if(page === "contact"){
+
+        document.getElementById("contact")
+        .scrollIntoView();
+
+        return;
+    }
+
+    if(page === "home"){
+
+        home.hidden = false;
+        shop.hidden = true;
+
+        window.scrollTo(0,0);
+
+        return;
+    }
+
+    const category =
+    categories.find(item => item.id === page);
+
+    if(!category){
+
+        location.hash = "#home";
+
+        return;
+    }
+
+    home.hidden = true;
+    shop.hidden = false;
+
+    document.getElementById("pageTitle")
+    .textContent = category.name.toUpperCase();
+
+    document.getElementById("searchInput")
+    .value = "";
+
+    let filteredProducts = products;
+
+    if(page !== "all"){
+
+        filteredProducts = products.filter(product =>
+            product.categories.includes(page)
+        );
+    }
+
+    showProducts(filteredProducts,"shopProducts");
+
+    window.scrollTo(0,0);
+
+}
+
+function searchProducts(){
+
+    const query = document
+    .getElementById("searchInput")
+    .value.toLowerCase().trim();
+
+    const page =
+    location.hash.replace("#","");
+
+    const result = products.filter(product => {
+
+        const matchesSearch =
+        (product.name + " " + product.description)
+        .toLowerCase().includes(query);
+
+        const matchesCategory =
+        page === "all" ||
+        product.categories.includes(page);
+
+        return matchesSearch && matchesCategory;
+
+    });
+
+    showProducts(result,"shopProducts");
+
+}
+
+document.getElementById("searchInput")
+.addEventListener("input",searchProducts);
+
+window.addEventListener("hashchange",openPage);
+
+showCategories();
+
+showFilters();
+
+showProducts(products,"homeProducts");
+
+openPage();
+
+</script>
+
 </body>
 </html>
