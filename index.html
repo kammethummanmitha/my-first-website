@@ -1,39 +1,94 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
 <html>
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Urban Style</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial;
-            background: #111;
-            color: white;
-            text-align: center;
-        }
-        header {
-            padding: 25px;
-            background: #000;
-            font-size: 30px;
-        }
-        section { padding: 50px 20px; }
-        .button {
-            background: orange;
-            color: black;
-            padding: 15px 30px;
-            border-radius: 8px;
-            text-decoration: none;
-            display: inline-block;
-        }
-    </style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urban Style</title>
+
+<style>
+body {
+    margin: 0;
+    background: #111;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+header {
+    padding: 25px;
+    background: black;
+    font-size: 32px;
+    font-weight: bold;
+}
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+.card {
+    background: #222;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+}
+.item {
+    font-size: 90px;
+    padding: 25px;
+}
+.price {
+    color: orange;
+    font-size: 24px;
+}
+button {
+    background: orange;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+footer { padding: 25px; }
+</style>
 </head>
+
 <body>
-    <header>URBAN STYLE</header>
-    <section>
-        <h1>Find Your Style</h1>
-        <p>Welcome to our clothing collection.</p>
-        <a class="button" href="https://wa.me/">Contact Us</a>
-    </section>
+
+<header>URBAN STYLE</header>
+
+<h1>Find Your Style</h1>
+<p>Welcome to our collection</p>
+
+<div class="products">
+
+    <div class="card">
+        <div class="item">👕</div>
+        <h2>Classic T-Shirt</h2>
+        <p class="price">Rs. 2,500</p>
+        <button onclick="order('Classic T-Shirt')">Order Now</button>
+    </div>
+
+    <div class="card">
+        <div class="item">👖</div>
+        <h2>Denim Jeans</h2>
+        <p class="price">Rs. 4,500</p>
+        <button onclick="order('Denim Jeans')">Order Now</button>
+    </div>
+
+    <div class="card">
+        <div class="item">🧥</div>
+        <h2>Urban Hoodie</h2>
+        <p class="price">Rs. 5,500</p>
+        <button onclick="order('Urban Hoodie')">Order Now</button>
+    </div>
+
+</div>
+
+<footer>© 2026 Urban Style</footer>
+
+<script>
+function order(product) {
+    alert("Your order: " + product);
+}
+</script>
+
 </body>
 </html>
