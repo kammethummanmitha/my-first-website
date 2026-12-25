@@ -1,860 +1,315 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+<title>GOLDEN CEYLON HUB</title>
 
-<title>
-Golden Ceylon Hub | Premium Fashion
-</title>
-
-<link rel="preconnect"
-href="https://fonts.googleapis.com">
-
-<link rel="preconnect"
-href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
-rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-
-:root{
-    --gold:#d4af37;
-    --dark:#0a0a0a;
-    --card:#171717;
-    --gray:#aaaaaa;
-}
-
 *{
+    margin:0;
+    padding:0;
     box-sizing:border-box;
-}
-
-html{
     scroll-behavior:smooth;
 }
 
 body{
-    margin:0;
-    background:var(--dark);
-    color:white;
-    font-family:Montserrat,Arial,sans-serif;
+    font-family:'Poppins',sans-serif;
+    background:#f7f6f2;
+    color:#111;
 }
 
-nav{
+header{
+    background:#080808;
+    color:white;
+    padding:20px;
+    text-align:center;
     position:sticky;
     top:0;
-    z-index:100;
-    background:#000;
-    padding:18px 5%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    flex-wrap:wrap;
-    gap:15px;
-    border-bottom:1px solid #333;
+    z-index:1000;
 }
 
 .logo{
-    color:var(--gold);
-    font-family:"Playfair Display",serif;
-    font-size:25px;
-    font-weight:bold;
-    cursor:pointer;
+    font-family:'Playfair Display',serif;
+    font-size:30px;
+    color:#d6ad55;
+    font-weight:800;
+    margin-bottom:15px;
 }
 
-.nav-links{
-    display:flex;
-    flex-wrap:wrap;
-    gap:18px;
-}
-
-.nav-links a{
-    color:white;
-    text-decoration:none;
-    font-size:13px;
-    font-weight:bold;
-}
-
-.nav-links a:hover{
-    color:var(--gold);
-}
-
-.hero{
-    min-height:85vh;
-    display:flex;
-    justify-content:flex-end;
-    align-items:center;
-    padding:7%;
-
-    background:
-    linear-gradient(to right,
-    rgba(0,0,0,0.1),
-    rgba(0,0,0,0.95)),
-    url("https://images.pexels.com/photos/13578629/pexels-photo-13578629.jpeg?auto=compress&cs=tinysrgb&w=1400")
-    center/cover no-repeat;
-}
-
-.hero-content{
-    text-align:right;
-    max-width:600px;
-}
-
-.badge{
-    display:inline-block;
-    background:var(--gold);
-    color:black;
-    padding:10px 25px;
-    border-radius:30px;
-    font-weight:bold;
-}
-
-h1{
-    font-family:"Playfair Display",serif;
-    font-size:clamp(50px,8vw,95px);
-    line-height:1;
-}
-
-.gold{
-    color:var(--gold);
-}
-
-.shop-btn{
-    display:inline-block;
-    background:var(--gold);
-    color:black;
-    padding:15px 35px;
-    text-decoration:none;
-    font-weight:bold;
-    margin-top:20px;
-}
-
-.section{
-    padding:70px 5%;
-}
-
-.section-title{
-    color:var(--gold);
-    font-family:"Playfair Display",serif;
-    font-size:40px;
-    text-align:center;
-}
-
-.categories{
-    display:grid;
-    grid-template-columns:
-    repeat(auto-fit,minmax(220px,1fr));
-    gap:20px;
-}
-
-.category{
-    min-height:250px;
-    display:flex;
-    flex-direction:column;
-    justify-content:flex-end;
-    padding:25px;
-    border-radius:12px;
-    background-size:cover;
-    background-position:center;
-    text-decoration:none;
-    color:white;
-    border:1px solid #333;
-    transition:0.3s;
-}
-
-.category:hover{
-    transform:translateY(-8px);
-    border-color:var(--gold);
-}
-
-.category h3{
-    color:var(--gold);
-    font-size:26px;
-    margin:0;
-}
-
-.category p{
-    font-size:14px;
-}
-
-.search{
-    display:block;
-    width:100%;
-    max-width:600px;
-    margin:25px auto;
-    padding:16px;
-    background:#222;
-    color:white;
-    border:1px solid #444;
-    border-radius:8px;
-    font-size:16px;
-}
-
-.filters{
+nav{
     display:flex;
     justify-content:center;
     flex-wrap:wrap;
-    gap:10px;
-    margin-bottom:35px;
+    gap:20px;
 }
 
-.filter-btn{
-    background:#222;
+nav a{
     color:white;
-    border:1px solid #444;
-    padding:10px 18px;
-    border-radius:25px;
-    cursor:pointer;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:1px;
 }
 
-.filter-btn:hover{
-    background:var(--gold);
-    color:black;
+nav a:hover{
+    color:#d6ad55;
+}
+
+.hero{
+    min-height:450px;
+    background:linear-gradient(#0008,#0008),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:30px;
+}
+
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:55px;
+    color:#e5c477;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:15px;
+}
+
+section{
+    padding:60px 6%;
+}
+
+.section-title{
+    font-family:'Playfair Display',serif;
+    text-align:center;
+    font-size:35px;
+    margin-bottom:35px;
 }
 
 .products{
     display:grid;
-    grid-template-columns:
-    repeat(auto-fit,minmax(min(100%,240px),1fr));
+    grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
     gap:25px;
 }
 
 .product{
-    background:var(--card);
-    border:1px solid #292929;
-    border-radius:12px;
+    background:white;
+    border-radius:8px;
     overflow:hidden;
-    transition:0.3s;
+    box-shadow:0 5px 20px #0001;
+    transition:.3s;
 }
 
 .product:hover{
     transform:translateY(-7px);
-    border-color:var(--gold);
 }
 
 .product img{
     width:100%;
-    height:330px;
+    height:260px;
     object-fit:cover;
-    display:block;
-}
-
-.product-info{
-    padding:20px;
 }
 
 .product h3{
-    margin-top:0;
-}
-
-.description{
-    color:var(--gray);
-    font-size:13px;
-    min-height:60px;
-}
-
-.price{
-    color:var(--gold);
-    font-size:23px;
-    font-weight:bold;
-}
-
-.order-btn{
-    display:block;
-    background:#25D366;
-    color:white;
-    padding:12px;
+    padding:15px 12px;
+    font-size:15px;
     text-align:center;
-    text-decoration:none;
-    border-radius:6px;
-    font-weight:bold;
-    font-size:13px;
 }
 
-.order-btn:hover{
-    background:#128C7E;
+.product a{
+    display:block;
+    background:#111;
+    color:#e5c477;
+    text-align:center;
+    padding:13px;
+    text-decoration:none;
+    font-size:12px;
+    font-weight:700;
 }
 
-.back-btn{
-    display:inline-block;
-    color:var(--gold);
-    text-decoration:none;
-    margin-bottom:20px;
+.product a:hover{
+    background:#d6ad55;
+    color:#111;
 }
 
 footer{
-    background:black;
-    text-align:center;
-    padding:60px 20px;
-    border-top:1px solid #333;
-}
-
-footer h2{
-    color:var(--gold);
-    font-family:"Playfair Display",serif;
-}
-
-footer a{
-    color:var(--gold);
-}
-
-.whatsapp{
-    position:fixed;
-    bottom:20px;
-    right:20px;
-    background:#25D366;
+    background:#080808;
     color:white;
-    padding:14px 20px;
-    border-radius:30px;
-    text-decoration:none;
-    font-weight:bold;
-    z-index:99;
-}
-
-.empty{
-    color:var(--gray);
     text-align:center;
-    grid-column:1/-1;
+    padding:30px;
 }
 
-@media(max-width:768px){
-
-    nav{
-        justify-content:center;
-    }
-
-    .logo{
-        text-align:center;
-    }
-
-    .nav-links{
-        justify-content:center;
-        gap:12px;
-    }
-
-    .hero{
-        justify-content:center;
-    }
-
-    .hero-content{
-        text-align:center;
-        background:rgba(0,0,0,0.7);
-        padding:25px;
-        border-radius:12px;
-    }
-
-    .section-title{
-        font-size:32px;
-    }
+footer span{
+    color:#d6ad55;
 }
 
+@media(max-width:600px){
+    .hero h1{font-size:38px;}
+    nav{gap:12px;}
+    nav a{font-size:11px;}
+}
 </style>
 </head>
 
 <body>
 
-<nav>
+<header>
+    <div class="logo">♛ GOLDEN CEYLON HUB</div>
 
-<div class="logo" onclick="location.hash='#home'">
-♛ GOLDEN CEYLON HUB
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#men">MEN</a>
+        <a href="#women">WOMEN</a>
+        <a href="#denim">DENIM</a>
+        <a href="#cotton">COTTON</a>
+        <a href="#shirts">SHIRTS</a>
+        <a href="#tshirts">T-SHIRTS</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h1>Fashion With Style</h1>
+        <p>Discover Your Perfect Style At Golden Ceylon Hub</p>
+    </div>
 </div>
 
-<div class="nav-links">
+<div id="collections"></div>
 
-<a href="#home">HOME</a>
-
-<a href="#men">MEN</a>
-
-<a href="#women">WOMEN</a>
-
-<a href="#denim">DENIM</a>
-
-<a href="#cotton">COTTON</a>
-
-<a href="#shirts">SHIRTS</a>
-
-<a href="#all">SHOP</a>
-
-<a href="#contact">CONTACT</a>
-
-</div>
-
-</nav>
-
-<main id="homePage">
-
-<section class="hero">
-
-<div class="hero-content">
-
-<span class="badge">
-NEW SEASON 2026
-</span>
-
-<h1>
-CEYLON<br>
-<span class="gold">LUXURY</span>
-</h1>
-
-<p>
-Premium fashion for everyone in Sri Lanka.
-</p>
-
-<a class="shop-btn" href="#all">
-EXPLORE COLLECTION
-</a>
-
-</div>
-
-</section>
-
-<section class="section">
-
-<h2 class="section-title">
-SHOP BY CATEGORY
-</h2>
-
-<div class="categories" id="categories">
-</div>
-
-</section>
-
-<section class="section">
-
-<h2 class="section-title">
-TOP 10 COLLECTIONS
-</h2>
-
-<div class="products" id="homeProducts">
-</div>
-
-</section>
-
-</main>
-
-<main id="shopPage" hidden>
-
-<section class="section">
-
-<a href="#home" class="back-btn">
-← BACK TO HOME
-</a>
-
-<h2 class="section-title" id="pageTitle">
-ALL PRODUCTS
-</h2>
-
-<input
-class="search"
-id="searchInput"
-type="search"
-placeholder="Search shirts, jeans, hoodies...">
-
-<div class="filters" id="filters">
-</div>
-
-<div class="products" id="shopProducts">
-</div>
-
-</section>
-
-</main>
-
-<footer id="contact">
-
-<h2>
-♛ GOLDEN CEYLON HUB
-</h2>
-
-<p>Premium Fashion in Sri Lanka</p>
-
-<p>Islandwide Delivery Across Sri Lanka</p>
-
-<p>
-WhatsApp:
-<a href="https://wa.me/94701391064">
-070 139 1064
-</a>
-</p>
-
-<p>
-© 2026 Golden Ceylon Hub.
-All Rights Reserved.
-</p>
-
+<footer>
+    <h2><span>GOLDEN CEYLON HUB</span></h2>
+    <p>Fashion • Quality • Style</p>
+    <p>WhatsApp: 0701391064</p>
+    <p>© 2026 All Rights Reserved</p>
 </footer>
-
-<a class="whatsapp"
-href="https://wa.me/94701391064">
-WhatsApp
-</a>
 
 <script>
 
-const phone = "94701391064";
-
-const products = [
-
-{
-name:"Ceylon Linen Shirt",
-price:4200,
-tag:"Best Seller",
-description:"Breathable pure linen, perfect for Sri Lankan tropical weather.",
-image:"298863",
-categories:["men","shirts"]
-},
-
-{
-name:"Oversized Street Tee",
-price:2800,
-tag:"Trending",
-description:"Heavyweight 240 GSM cotton with drop-shoulder urban fit.",
-image:"1656684",
-categories:["men","cotton","shirts"]
-},
-
-{
-name:"Modern Batik Dress",
-price:6500,
-tag:"New Arrival",
-description:"Handcrafted vibrant Ceylon batik styling for casual and evening wear.",
-image:"1536619",
-categories:["women"]
-},
-
-{
-name:"Signature Black Tee",
-price:2500,
-tag:"Classic",
-description:"Ultra-soft slim fit cotton tee.",
-image:"8346230",
-categories:["men","cotton","shirts"]
-},
-
-{
-name:"Colombo Urban Hoodie",
-price:5200,
-tag:"Limited",
-description:"Premium fleece hoodie ideal for trips and night outs.",
-image:"1183266",
-categories:["men","jackets"]
-},
-
-{
-name:"Smart Casual Polo",
-price:3400,
-tag:"Office Wear",
-description:"Crisp collar polo shirt for workdays and weekend dinners.",
-image:"1043474",
-categories:["men","shirts"]
-},
-
-{
-name:"Tropical Midi Dress",
-price:4800,
-tag:"Summer Vibe",
-description:"Lightweight flowy silhouette inspired by coastal fashion.",
-image:"1926769",
-categories:["women"]
-},
-
-{
-name:"Classic Denim Layer",
-price:6900,
-tag:"Popular",
-description:"Durable washed denim jacket with modern tailored stitching.",
-image:"4066292",
-categories:["men","denim","jackets"]
-},
-
-{
-name:"Urban Cargo & Tee Set",
-orderName:"Urban Cargo Set",
-price:5500,
-tag:"Activewear",
-description:"Relaxed street-ready outfit for everyday movement.",
-image:"16069737",
-categories:["men"]
-},
-
-{
-name:"Royal Evening Blazer",
-price:9500,
-tag:"Luxury",
-description:"Sharp tailored blazer for weddings and special occasions.",
-image:"2896853",
-categories:["men","jackets"]
-}
-
-];
-
 const categories = [
-
 {
 id:"men",
-name:"Men's Fashion",
-image:"16069737"
+title:"MEN",
+items:[
+"Men Casual Outfit","Men Formal Outfit","Men Polo Shirt",
+"Men Streetwear","Men Fashion Outfit","Men Smart Casual",
+"Men Summer Outfit","Men Classic Style","Men Modern Outfit",
+"Men Daily Wear"
+]
 },
-
 {
 id:"women",
-name:"Women's Fashion",
-image:"1536619"
+title:"WOMEN",
+items:[
+"Women Casual Dress","Women Fashion Outfit","Women Summer Dress",
+"Women Elegant Dress","Women Street Style","Women Modern Outfit",
+"Women Party Dress","Women Daily Wear","Women Classic Style",
+"Women Fashion Collection"
+]
 },
-
 {
 id:"denim",
-name:"Denim Collection",
-image:"4066292"
+title:"DENIM COLLECTION",
+items:[
+"Classic Blue Denim","Slim Fit Jeans","Black Denim",
+"Light Blue Jeans","Dark Blue Denim","Straight Fit Jeans",
+"Denim Jacket","Relaxed Fit Jeans","Vintage Denim",
+"Modern Denim Style"
+]
 },
-
 {
 id:"cotton",
-name:"Cotton Collection",
-image:"8346230"
+title:"COTTON COLLECTION",
+items:[
+"Classic Cotton Wear","Premium Cotton Outfit","Soft Cotton T-Shirt",
+"Cotton Casual Wear","White Cotton Top","Black Cotton Outfit",
+"Comfort Cotton Wear","Cotton Daily Style","Premium Cotton Tee",
+"Classic Cotton Collection"
+]
 },
-
 {
 id:"shirts",
-name:"Shirts & T-Shirts",
-image:"1656684"
+title:"SHIRTS",
+items:[
+"Classic White Shirt","Black Formal Shirt","Casual Shirt",
+"Oxford Shirt","Linen Style Shirt","Striped Shirt",
+"Check Shirt","Slim Fit Shirt","Premium Shirt",
+"Modern Casual Shirt"
+]
 },
-
 {
-id:"jackets",
-name:"Hoodies & Jackets",
-image:"1183266"
-},
-
-{
-id:"all",
-name:"All Products",
-image:"13578629"
+id:"tshirts",
+title:"T-SHIRTS",
+items:[
+"Classic T-Shirt","Black T-Shirt","White T-Shirt",
+"Oversized T-Shirt","Graphic T-Shirt","Cotton T-Shirt",
+"Streetwear T-Shirt","Premium T-Shirt","Casual T-Shirt",
+"Modern T-Shirt"
+]
 }
-
 ];
 
-function photo(id){
-    return "https://images.pexels.com/photos/"
-    + id
-    + "/pexels-photo-"
-    + id
-    + ".jpeg?auto=compress&cs=tinysrgb&w=600";
-}
-
-function showCategories(){
-
-    const box = document.getElementById("categories");
-
-    box.innerHTML = categories.map(category => `
-
-        <a class="category"
-        href="#${category.id}"
-
-        style="background-image:
-        linear-gradient(transparent,#000),
-        url('${photo(category.image)}')">
-
-        <h3>${category.name}</h3>
-
-        <p>EXPLORE COLLECTION →</p>
-
-        </a>
-
-    `).join("");
-
-}
-
-function showProducts(list,elementId){
-
-    const box = document.getElementById(elementId);
-
-    if(list.length === 0){
-
-        box.innerHTML = `
-        <p class="empty">
-        No products found.
-        </p>`;
-
-        return;
-    }
-
-    box.innerHTML = list.map(product => {
-
-        const message =
-        "Hello Golden Ceylon Hub! I want to order "
-        + (product.orderName || product.name);
-
-        const orderLink =
-        "https://wa.me/"
-        + phone
-        + "?text="
-        + encodeURIComponent(message);
-
-        return `
-
-        <div class="product">
-
-            <img
-            src="${photo(product.image)}"
-            alt="${product.name}"
-            loading="lazy">
-
-            <div class="product-info">
-
-                <small class="gold">
-                ${product.tag}
-                </small>
-
-                <h3>${product.name}</h3>
-
-                <p class="description">
-                ${product.description}
-                </p>
-
-                <p class="price">
-                Rs. ${product.price.toLocaleString("en-US")}
-                </p>
-
-                <a class="order-btn"
-                href="${orderLink}">
-
-                ORDER ON WHATSAPP
-
-                </a>
-
-            </div>
-
-        </div>
-
-        `;
-
-    }).join("");
-
-}
-
-function showFilters(){
-
-    const box = document.getElementById("filters");
-
-    box.innerHTML = categories.map(category => `
-
-        <button class="filter-btn"
-        onclick="location.hash='#${category.id}'">
-
-        ${category.name}
-
-        </button>
-
-    `).join("");
-
-}
-
-function openPage(){
-
-    const page =
-    location.hash.replace("#","") || "home";
-
-    const home =
-    document.getElementById("homePage");
-
-    const shop =
-    document.getElementById("shopPage");
-
-    if(page === "contact"){
-
-        document.getElementById("contact")
-        .scrollIntoView();
-
-        return;
-    }
-
-    if(page === "home"){
-
-        home.hidden = false;
-        shop.hidden = true;
-
-        window.scrollTo(0,0);
-
-        return;
-    }
-
-    const category =
-    categories.find(item => item.id === page);
-
-    if(!category){
-
-        location.hash = "#home";
-
-        return;
-    }
-
-    home.hidden = true;
-    shop.hidden = false;
-
-    document.getElementById("pageTitle")
-    .textContent = category.name.toUpperCase();
-
-    document.getElementById("searchInput")
-    .value = "";
-
-    let filteredProducts = products;
-
-    if(page !== "all"){
-
-        filteredProducts = products.filter(product =>
-            product.categories.includes(page)
-        );
-    }
-
-    showProducts(filteredProducts,"shopProducts");
-
-    window.scrollTo(0,0);
-
-}
-
-function searchProducts(){
-
-    const query = document
-    .getElementById("searchInput")
-    .value.toLowerCase().trim();
-
-    const page =
-    location.hash.replace("#","");
-
-    const result = products.filter(product => {
-
-        const matchesSearch =
-        (product.name + " " + product.description)
-        .toLowerCase().includes(query);
-
-        const matchesCategory =
-        page === "all" ||
-        product.categories.includes(page);
-
-        return matchesSearch && matchesCategory;
-
-    });
-
-    showProducts(result,"shopProducts");
-
-}
-
-document.getElementById("searchInput")
-.addEventListener("input",searchProducts);
-
-window.addEventListener("hashchange",openPage);
-
-showCategories();
-
-showFilters();
-
-showProducts(products,"homeProducts");
-
-openPage();
+const images=[
+"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+"https://images.unsplash.com/photo-1503341504253-dff4815485f1",
+"https://images.unsplash.com/photo-1512436991641-6745cdb1723f",
+"https://images.unsplash.com/photo-1529139574466-a303027c1d8b",
+"https://images.unsplash.com/photo-1490114538077-0a7f8cb49891",
+"https://images.unsplash.com/photo-1483985988355-763728e1935b",
+"https://images.unsplash.com/photo-1542272604-787c3835535d",
+"https://images.unsplash.com/photo-1596755094514-f87e34085b2c",
+"https://images.unsplash.com/photo-1496747611176-843222e1e57c",
+"https://images.unsplash.com/photo-1525507119028-ed4c629a60a3"
+];
+
+const container=document.getElementById("collections");
+
+categories.forEach(category=>{
+
+let html=`
+<section id="${category.id}">
+<h2 class="section-title">${category.title}</h2>
+<div class="products">
+`;
+
+category.items.forEach((item,index)=>{
+
+let message=encodeURIComponent(
+"Hello Golden Ceylon Hub, I am interested in "+item+". Please send me the price and available sizes."
+);
+
+html+=`
+<div class="product">
+<img src="${images[index]}?auto=format&fit=crop&w=600&q=80"
+alt="${item}" loading="lazy">
+
+<h3>${item}</h3>
+
+<a href="https://wa.me/94701391064?text=${message}"
+target="_blank">
+ORDER / DETAILS
+</a>
+</div>
+`;
+
+});
+
+html+=`
+</div>
+</section>
+`;
+
+container.innerHTML+=html;
+
+});
 
 </script>
 
