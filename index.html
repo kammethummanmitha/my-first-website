@@ -1,255 +1,330 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>URBAN STYLE</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<title>Golden Ceylon Hub</title>
 
-        body {
-            margin: 0;
-            background: #111;
-            color: white;
-            font-family: Arial, sans-serif;
-        }
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
 
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 6%;
-            background: black;
-        }
+<style>
 
-        .logo {
-            font-size: 22px;
-            font-weight: bold;
-            letter-spacing: 3px;
-        }
+*{
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 18px;
-        }
+body{
+    margin:0;
+    background:#101010;
+    color:white;
+    font-family:'Montserrat',Arial,sans-serif;
+}
 
-        .hero {
-            min-height: 600px;
-            display: flex;
-            align-items: center;
-            padding: 7%;
-            background:
-                linear-gradient(
-                    to right,
-                    rgba(0,0,0,0.1),
-                    rgba(0,0,0,0.9)
-                ),
-                url('https://images.pexels.com/photos/13578629/pexels-photo-13578629.jpeg?auto=compress&cs=tinysrgb&w=1200')
-                left center / cover no-repeat;
-        }
+/* Navigation */
 
-        .hero-content {
-            margin-left: auto;
-            max-width: 550px;
-        }
+nav{
+    background:black;
+    padding:20px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
 
-        .badge {
-            display: inline-block;
-            background: white;
-            color: black;
-            padding: 15px;
-            border-radius: 50%;
-            font-weight: bold;
-        }
+.logo{
+    color:#d4af37;
+    font-weight:800;
+    font-size:24px;
+    letter-spacing:3px;
+}
 
-        h1 {
-            font-size: clamp(50px, 9vw, 110px);
-            line-height: 0.9;
-            margin: 25px 0;
-        }
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
 
-        .shop-button {
-            display: inline-block;
-            padding: 15px 35px;
-            background: white;
-            color: black;
-            text-decoration: none;
-            font-weight: bold;
-            margin-top: 20px;
-        }
+nav a:hover{
+    color:#d4af37;
+}
 
-        .collection {
-            padding: 60px 6%;
-            text-align: center;
-        }
+/* Main background */
 
-        .products {
-            display: grid;
-            grid-template-columns:
-                repeat(auto-fit, minmax(220px, 1fr));
-            gap: 25px;
-        }
+.hero{
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    padding:8%;
 
-        .product {
-            background: #222;
-            padding: 15px;
-            border-radius: 10px;
-        }
+    background:
+    linear-gradient(to right,
+    rgba(0,0,0,0.1),
+    rgba(0,0,0,0.95)),
 
-        .product img {
-            width: 100%;
-            height: 320px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
+    url('https://images.pexels.com/photos/13578629/pexels-photo-13578629.jpeg?auto=compress&cs=tinysrgb&w=1200')
+    left center/cover no-repeat;
+}
 
-        button {
-            background: white;
-            color: black;
-            border: none;
-            padding: 12px 25px;
-            cursor: pointer;
-            font-weight: bold;
-        }
+.hero-content{
+    max-width:600px;
+}
 
-        button:hover,
-        .shop-button:hover {
-            background: #aaa;
-        }
+.badge{
+    display:inline-block;
+    background:#d4af37;
+    color:black;
+    padding:20px;
+    border-radius:50%;
+    text-align:center;
+    font-weight:800;
+}
 
-        footer {
-            background: black;
-            text-align: center;
-            padding: 30px;
-        }
+h1{
+    font-size:clamp(55px,9vw,110px);
+    line-height:0.9;
+    margin:25px 0;
+}
 
-        @media (max-width: 600px) {
-            nav {
-                flex-direction: column;
-                gap: 15px;
-            }
+.gold{
+    color:#d4af37;
+}
 
-            nav a {
-                margin: 0 8px;
-            }
+.shop-btn{
+    display:inline-block;
+    background:#d4af37;
+    color:black;
+    padding:16px 40px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:20px;
+}
 
-            .hero {
-                min-height: 550px;
-                background-position: 35% center;
-            }
+.shop-btn:hover{
+    background:white;
+}
 
-            .hero-content {
-                background: rgba(0,0,0,0.6);
-                padding: 20px;
-            }
-        }
-    </style>
+/* Products */
+
+.collection{
+    padding:70px 6%;
+    text-align:center;
+}
+
+.collection h2{
+    color:#d4af37;
+    font-size:35px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.product{
+    background:#202020;
+    padding:15px;
+    border-radius:15px;
+    border:1px solid #333;
+}
+
+.product img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.product h3{
+    color:#d4af37;
+}
+
+.price{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.order-btn{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.order-btn:hover{
+    background:#128C7E;
+}
+
+/* Contact */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer h2{
+    color:#d4af37;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+@media(max-width:600px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav a{
+        margin:0 8px;
+    }
+
+    .hero{
+        min-height:550px;
+    }
+
+    .hero-content{
+        background:rgba(0,0,0,0.7);
+        padding:20px;
+    }
+}
+
+</style>
 </head>
 
 <body>
 
 <nav>
-    <div class="logo">URBAN STYLE</div>
 
-    <div>
-        <a href="#">Home</a>
-        <a href="#collection">Men</a>
-        <a href="#collection">Women</a>
-        <a href="#contact">Contact</a>
-    </div>
+<div class="logo">
+    ♛ GOLDEN CEYLON HUB
+</div>
+
+<div>
+    <a href="#">Home</a>
+    <a href="#collection">Shop</a>
+    <a href="#contact">Contact</a>
+</div>
+
 </nav>
 
 <section class="hero">
 
-    <div class="hero-content">
+<div class="hero-content">
 
-        <div class="badge">
-            UP TO<br>50% OFF
-        </div>
+<div class="badge">
+UP TO<br>50% OFF
+</div>
 
-        <h1>FASHION<br>SALE</h1>
+<h1>
+FASHION<br>
+<span class="gold">SALE</span>
+</h1>
 
-        <p>
-            Discover your style.
-            Premium fashion for everyone.
-        </p>
+<p>
+Discover your unique style with
+Golden Ceylon Hub.
+Premium fashion for everyone.
+</p>
 
-        <a class="shop-button" href="#collection">
-            SHOP NOW
-        </a>
+<a href="#collection" class="shop-btn">
+SHOP NOW
+</a>
 
-    </div>
+</div>
 
 </section>
 
 <section class="collection" id="collection">
 
-    <h2>OUR COLLECTION</h2>
-    <p>Find your perfect style</p>
+<h2>OUR COLLECTION</h2>
 
-    <div class="products">
+<p>Style that makes you stand out</p>
 
-        <div class="product">
-            <img
-                src="https://images.pexels.com/photos/8346230/pexels-photo-8346230.jpeg?auto=compress&cs=tinysrgb&w=600"
-                alt="Black T-shirt">
+<div class="products">
 
-            <h3>Black T-Shirt</h3>
-            <p>Rs. 2,500</p>
+<div class="product">
 
-            <button onclick="order('Black T-Shirt')">
-                ORDER NOW
-            </button>
-        </div>
+<img src="https://images.pexels.com/photos/8346230/pexels-photo-8346230.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Black T-shirt">
 
-        <div class="product">
-            <img
-                src="https://images.pexels.com/photos/4066292/pexels-photo-4066292.jpeg?auto=compress&cs=tinysrgb&w=600"
-                alt="Casual clothing">
+<h3>Black T-Shirt</h3>
 
-            <h3>Casual Collection</h3>
-            <p>Rs. 4,500</p>
+<p class="price">Rs. 2,500</p>
 
-            <button onclick="order('Casual Collection')">
-                ORDER NOW
-            </button>
-        </div>
+<a class="order-btn"
+href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Black%20T-Shirt">
+ORDER NOW
+</a>
 
-        <div class="product">
-            <img
-                src="https://images.pexels.com/photos/16069737/pexels-photo-16069737.jpeg?auto=compress&cs=tinysrgb&w=600"
-                alt="Urban fashion">
+</div>
 
-            <h3>Urban Collection</h3>
-            <p>Rs. 5,500</p>
+<div class="product">
 
-            <button onclick="order('Urban Collection')">
-                ORDER NOW
-            </button>
-        </div>
+<img src="https://images.pexels.com/photos/4066292/pexels-photo-4066292.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Casual clothing">
 
-    </div>
+<h3>Casual Collection</h3>
+
+<p class="price">Rs. 4,500</p>
+
+<a class="order-btn"
+href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Casual%20Collection">
+ORDER NOW
+</a>
+
+</div>
+
+<div class="product">
+
+<img src="https://images.pexels.com/photos/16069737/pexels-photo-16069737.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Urban clothing">
+
+<h3>Urban Collection</h3>
+
+<p class="price">Rs. 5,500</p>
+
+<a class="order-btn"
+href="https://wa.me/94701391064?text=Hello%20Golden%20Ceylon%20Hub!%20I%20want%20to%20order%20Urban%20Collection">
+ORDER NOW
+</a>
+
+</div>
+
+</div>
 
 </section>
 
 <footer id="contact">
-    <h2>URBAN STYLE</h2>
-    <p>Fashion for everyone</p>
-    <p>© 2026 URBAN STYLE</p>
+
+<h2>♛ GOLDEN CEYLON HUB</h2>
+
+<p>Premium Fashion in Sri Lanka</p>
+
+<p>WhatsApp: 070 139 1064</p>
+
+<p>© 2026 Golden Ceylon Hub</p>
+
 </footer>
 
-<script>
-    function order(product) {
-        alert(
-            "You selected: " + product +
-            "\nOnline ordering coming soon!"
-        );
-    }
-</script>
+<a class="whatsapp"
+href="https://wa.me/94701391064">
+WhatsApp
+</a>
 
 </body>
 </html>
